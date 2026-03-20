@@ -1,0 +1,10 @@
+010,Lap trinh vien,30/01/28,2 1200
+002,Ke toan,26/02/27,3 1200
+004,Thiet ke do hoa,28/01/26,5 1400
+003,Nhan vien kinh doanh,31/01/26,4 1500
+005,Tro ly giam doc,20/01/25,1 2000
+007,Digital Marketing,26/02/26,7 1650
+006,Quan tri he thong,15/03/27,9 1700
+008,Chuyen vien nhan su,12/04/26,2 1300
+009,Ky su phan mem,18/05/28,8 2100
+001,Phan tich du lieu,22/06/27,5 1900
